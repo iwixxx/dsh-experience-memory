@@ -1,5 +1,7 @@
 # Experience Memory for DeepSeek Harness
 
+[English](README.en.md) · **简体中文**
+
 本地 Cordis 工具插件。通过 stdio 调用 [Experience Memory](https://github.com/iwixxx/experience-memory) 的 Python MCP 服务。已在 Windows、Node 24.22.3、DSH 0.3.0-rc.4、Python 3.11.9 与 Experience Memory bfdaef8 上验证。
 
 | DSH 工具 | MCP 工具 | 用途 |
